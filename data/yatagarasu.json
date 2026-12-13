@@ -6,9 +6,16 @@
     "Viprin & More"
   ],
   "verifier": "Lemon",
-  "verification": null,
+  "verification": "https://youtu.be/tRB0m_UV83M",
   "percentToQualify": 100,
   "password": "N/A",
   "points": 346.83,
-  "records": []
+  "records": [
+    {
+      "user": "Lemon",
+      "link": "https://youtu.be/tRB0m_UV83M",
+      "percent": 100,
+      "hz": "NaN"
+    }
+  ]
 }
