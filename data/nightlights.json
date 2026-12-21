@@ -6,9 +6,16 @@
     "riley & More"
   ],
   "verifier": "BataaEmpire",
-  "verification": null,
+  "verification": "https://youtu.be/V9UEn-9zszk",
   "percentToQualify": 100,
   "password": "N/A",
   "points": 9.89,
-  "records": []
+  "records": [
+    {
+      "user": "BataaEmpire",
+      "link": "https://youtu.be/V9UEn-9zszk",
+      "percent": 100,
+      "hz": "NaN"
+    }
+  ]
 }
