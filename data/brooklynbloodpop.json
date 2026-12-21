@@ -6,9 +6,16 @@
     "StarkytheSalad & Bordonn"
   ],
   "verifier": "hashaaGd",
-  "verification": null,
+  "verification": "https://youtu.be/E4XR_O1Ei9Y",
   "percentToQualify": 100,
   "password": "N/A",
   "points": 11.68,
-  "records": []
+  "records": [
+    {
+      "user": "hashaaGd",
+      "link": "https://youtu.be/E4XR_O1Ei9Y",
+      "percent": 100,
+      "hz": "NaN"
+    }
+  ]
 }
