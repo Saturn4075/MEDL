@@ -6,9 +6,16 @@
     "KrmaL & More"
   ],
   "verifier": "Manlai1",
-  "verification": null,
+  "verification": "https://youtu.be/JLdSp5F5PGA",
   "percentToQualify": 100,
   "password": "N/A",
   "points": 15.36,
-  "records": []
+  "records": [
+    {
+      "user": "Manlai1",
+      "link": "https://youtu.be/JLdSp5F5PGA",
+      "percent": 100,
+      "hz": "NaN"
+    }
+  ]
 }
