@@ -6,9 +6,16 @@
     "MrSpaghetti & More"
   ],
   "verifier": "Manlai1",
-  "verification": null,
+  "verification": "https://youtu.be/4tpjmeVHBkQ",
   "percentToQualify": 100,
   "password": "N/A",
   "points": 5.73,
-  "records": []
+  "records": [
+    {
+      "user": "Manlai1",
+      "link": "https://youtu.be/4tpjmeVHBkQ",
+      "percent": 100,
+      "hz": "NaN"
+    }
+  ]
 }
