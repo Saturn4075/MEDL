@@ -6,9 +6,16 @@
     "Viprin & More"
   ],
   "verifier": "Saturn4075",
-  "verification": null,
+  "verification": "https://youtu.be/0yKtq1PJeDQ",
   "percentToQualify": 100,
   "password": "N/A",
   "points": 370.29,
-  "records": []
+  "records": [
+    {
+      "user": "Saturn4075",
+      "link": "https://youtu.be/0yKtq1PJeDQ",
+      "percent": 100,
+      "hz": "NaN"
+    }
+  ]
 }
