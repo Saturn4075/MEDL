@@ -6,9 +6,16 @@
     "Roszek"
   ],
   "verifier": "Meeren",
-  "verification": null,
+  "verification": "https://youtu.be/0la9o9Q98w0",
   "percentToQualify": 100,
   "password": "N/A",
   "points": 5.39,
-  "records": []
+  "records": [
+    {
+      "user": "Meeren",
+      "link": "https://youtu.be/0la9o9Q98w0",
+      "percent": 100,
+      "hz": "NaN"
+    }
+  ]
 }
