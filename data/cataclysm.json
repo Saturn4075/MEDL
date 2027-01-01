@@ -72,6 +72,12 @@
       "hz": "NaN"
     },
     {
+      "user": "Nano",
+      "link": "https://youtu.be/u1uC60YTV5U",
+      "percent": 100,
+      "hz": "NaN"
+    },
+    {
       "user": "BadGMD",
       "link": "https://www.youtube.com/watch?v=tNX5QJWh5-M",
       "percent": 100,
@@ -86,12 +92,6 @@
     {
       "user": "SpringWater",
       "link": "https://youtu.be/t2G5hyTmNks",
-      "percent": 100,
-      "hz": "NaN"
-    },
-    {
-      "user": "Nano",
-      "link": "https://youtu.be/u1uC60YTV5U",
       "percent": 100,
       "hz": "NaN"
     },
