@@ -6,9 +6,16 @@
     "RanOutOfUsers"
   ],
   "verifier": "Manlai1",
-  "verification": null,
+  "verification": "https://youtu.be/W6igKZs-pEA",
   "percentToQualify": 100,
   "password": "N/A",
   "points": 12.81,
-  "records": []
+  "records": [
+    {
+      "user": "Manlai1",
+      "link": "https://youtu.be/W6igKZs-pEA",
+      "percent": 100,
+      "hz": "NaN"
+    }
+  ]
 }
